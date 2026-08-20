@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/all.css">
+  <link rel="stylesheet" href="../css/campaign.css">
+  <link rel="icon" href="../image/logo.png">
+  <title>캠페인</title>
+</head>
+<body>
+  <header>
+    <div id="title-box"> <!-- 제목 -->
+      <a href="../html/main.html" id="title" target="_blank"><img src="../image/logo.png" alt="logo" id="logo-icon"><h1>Clean Plate</h1></a>
+    </div>
+    <nav> <!-- 메뉴 -->
+      <ul id="nav">
+        <li>잔반 줄이기
+          <ul>
+            <a href="../html/solution.html" target="_blank"><li>해결방안</li></a>
+            <li>홍보 동영상</li>
+            <li>홍보 포스터</li>
+          </ul>
+        </li>
+        <li>캠페인
+          <ul>
+            <a href="../html/campaign.html" target="_blank"><li>캠페인 조회</li></a>
+            <li>당첨자 발표</li>
+          </ul>
+        </li>
+        <li>식단정보
+          <ul>
+            <li>오늘의 급식</li>
+            <li>식단표</li>
+            <li>영양정보</li>
+          </ul> 
+        </li>
+        <li>고객지원
+          <ul>
+            <li>공지사항</li>
+            <li>자료실</li>
+            <li>문의창</li>
+          </ul>
+        </li>
+        <li>나의 활동
+          <ul>
+            <li>참여 내역</li>
+            <li>나의 잔반 기록</li>
+            <li>회원정보 수정</li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div id="search-bar"> <!-- 검색 창 -->
+      <form>
+        <label><input type="text" id="search"></label>
+      </form>
+      <img src="../image/search-icon.png" alt="search-icon" id="search-icon">
+    </div>
+    <div id="login"> <!-- 로그인 -->
+      <a href="login.html" id="login-link">로그인</a>
+    </div>
+  </header>
+  <main>
+    <section class="campaign-box" id="check-box"> 
+      <div id="DGSW-campaign-box"> 
+        <p class="campaign-title">우리학교 잔반 처리 캠페인</p> <!--부제목-->
+        <div id="info-text-box"> <!--카테고리의 정보 묶음 박스-->
+          <div class="campaign-card" id="gift-card"><p>다양한 상품과 간식 제공!</p></div>
+          <div class="campaign-card" id="picture-card"><p>사진 촬영 가능!</p></div>
+          <div class="campaign-card" id="realTime-card"><p>급식 현황 체크 가능!</p></div>
+        </div>
+        <p id="short-text">오늘 비운 <br>
+          식판 하나가<br> <!--짧은 줄글-->
+          내일의 푸른 지구를 <br> 만듭니다.</p>
+      </div>
+      <div id="campaign-check-image"> <!-- 학교 캠페인 포스터 -->
+        <img src="../image/campaign-Eat with the King.png" alt="campaign-Eat with the king" id="EatWithTheKing">
+      </div>
+    </section>
+    <section class="campaign-box" id="campaign-instagram-info-box">
+      <div class="campaign-class-Box" id="campaign-instagram-box">
+        <p class="campaign-title">우리학교 캠페인 보러하기</p> <!-- 부제목 -->
+        <table id="campaign-instagram-info"> <!--표-->
+          <caption>식생활부 팔로우 시 받는 혜택</caption>
+          <tr>
+            <th rowspan="3">식생활부<br>팔로우 시</th>
+            <td>1, 최근 캠페인 확인 가능</td>
+          </tr>
+          <tr>
+            <td>2, 참여방법, 마감일 등 세부사항 확인 가능</td>
+          </tr>
+          <tr>
+            <td>3, 급식 확인 가능</td>
+          </tr>
+        </table>
+      </div>
+      <a href="form.html " id="campaign-application-link" target="_blank">캠페인 신청하러 가기</a>
+      <div id="DGSW-instagram-link-box">
+        <div id="DGSW-instagram-big-box"> <!-- 인스타 계정 모양 만들기 -->
+          <img src="../image/DGSW-instagram-logo.png" alt="DGSW-instagram-img" id="DGSW-instagram">
+          <div id="DGSW-instagram-middle-box">
+            <p><span id="DGSW-instagram-title">dgsw_meal-official</span> <br>
+              대구소프트웨어마이스터고 식생활부</p> <!-- 인스타 이름 -->
+            <div id="DGSW-instagram-small-box"> <!-- 인스타 정보 모음 박스 -->
+              <p>게시물 <span class="bold-num">51</span></p>
+              <p>팔로워 <span class="bold-num">147</span></p>
+              <p>팔로우 <span class="bold-num">187</span></p>
+            </div>
+          </div>
+        </div>
+        <a href="https://www.instagram.com/dgsw_meal_official/" target="_blank" id="instagram-follow-link">팔로우</a>
+        <!-- 인스타 링크타고 가는 버튼 -->
+      </div>
+    </section>
+    <section class="campaign-box" id="other-campaign-box">
+      <div class="campaign-class-Box" id="ohter-campaign-zip">
+        <div>
+          <p class="campaign-title">다른 캠페인 보러가기</p> <!-- 부제목 -->
+          <img src="../image/image copy.png" alt="other-campaign-poster" id="other-campaign-poster">
+          <div id="other-campaign-info">
+            <p>남기지 않은 한 끼의 정성은 <br> <!-- 간단한 글 -->
+              푸른 내일을 피워내는 작은 씨앗입니다.</p>
+            <button class="button" id="other-campaign-more">캠페인 목록 알아보기</button> <!-- 캠페인 더 알아보는 버튼 -->
+            <button class="button" id="replay-poem">시 다시보기</button> <!-- 시 다시 보는 버튼 -->
+          </div>
+        </div>
+        <div id="poem"> <!-- 잔반 관련 시-->
+          <p id="poem-text">
+            한 톨의 밥에도 누군가의 땀과 정성이 담겨 있습니다.<br>
+            우리가 남기지 않은 한 끼는 감사의 마음이 되고,<br>
+            버려지지 않은 한 숟가락은 지구를 위한 작은 실천이 됩니다.<br>
+            오늘 깨끗이 비운 식판 하나가 모여 <br>
+            더 푸르고 따뜻한 내일을 만들어 갑니다. <br>
+            <span id="writer">-작가 chat GPT-</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-info"> <!-- 제작 정보 -->
+      <p>제작 : 대구소프트웨어마이스터고등학교</p>
+      <p>제작자 : 1212 송하율, 1207 강효제</p>
+      <p>제작년도 : 2026년 6월 26일</p>
+    </div>
+    <div id="tel" class="footer-info"> <!-- 전화번호 -->
+      <p>교무실 번호 : 053-231-9226</p>
+      <p>행정실 : 053-231-9215</p>
+    </div>
+    <div> <!-- 주의문 -->
+      <p>주의 : 해당 웹사이트는 대구소프트웨어마이스터고등학교의 저작권이므로 복사 또는 불법 유포시 처벌받을 수 있습니다.</p>
+    </div>
+    <ul id="low"> <!-- 법 관련 내용 -->
+      <li>개인정보 처리 방침</li>
+      <li>사이트 이용 약관</li>
+      <li>사용자 쿠키 정책</li>
+    </ul>
+  </footer>
+  <script src="../javascript/campaign.js"></script>
+</body>
+</html>

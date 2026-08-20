@@ -1,0 +1,79 @@
+section {
+  text-align: center;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+#warning-video-container {
+  margin: 40px 0px;
+}
+
+#problem-box {
+  font-size: 27px;
+  display: flex;
+  justify-content: space-around;
+}
+
+#problem-text-box {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  width: 700px;
+  gap: 20px;
+}
+
+.problem-card {
+  width: 280px;
+  height: 100px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: rgb(203, 243, 200);
+  display: flex;
+  text-align: start;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#video-container {
+  padding: 110px 0px;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: black;
+  line-height: 60px;
+  background-color: rgb(203, 243, 200);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.video-card:hover {
+  transform: scale(1.03);
+} /* 마우스를 올렸을때, 크기가 원래보다 약 1.03배 커지도록 조정 */
+
+#video-box {
+  margin-top: 70px;
+  width: 1100px;
+  justify-self: center;
+  display: flex;
+  justify-content: space-around;
+}
+
+.profile-image {
+  width: 250px;
+  border-radius: 50%;
+}
+
+#problem-box {
+  margin-top: 50px;
+  display: flex;
+  gap: 30px;
+}
+
+#food-in-trash {
+  width: 600px;
+}

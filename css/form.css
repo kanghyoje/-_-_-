@@ -1,0 +1,93 @@
+/* 폼설정 */
+#application_form {
+  width: 800px;
+  margin: 0px auto;
+  padding-top: 100px;
+}
+
+/* 필드셋 설정 */
+#application_fieldset {
+  padding: 20px;
+  line-height: 50px; /*줄간격 조절 */
+  font-size: large;
+  border-radius: 10px;
+  background-color: white;
+  border: 2px solid gray;
+}
+
+
+textarea {
+  vertical-align: top; /* textarea앞 컨텐츠를 위로 */
+  width: 600px;
+  height: 150px;
+  font-size: 16px;
+  padding: 5px;
+  resize: none /* 사이즈 고정 */
+}
+
+/* 버튼 박스 위치 조절 */
+#buttons{
+  margin: 0px auto;
+  width: 300px;
+  height: 30px;
+}
+
+/* 버튼 스타일링 */
+button {
+  font-size: 16px;
+  height: 24px;
+  line-height: 18px; /* 세로정렬 */
+  width: 110px;
+  margin-left: 25px; /* 간격 */
+  border-radius: 5px;
+  border: 1px solid gray;
+  
+}
+
+.contents {
+  margin-right: 20px;
+}
+
+/* 레전드태그를 폼태그와 스타일을 연결 시킨 디자인 */
+legend {
+  padding: 0px 10px; /*중앙정렬*/
+  background-color: white;
+  border-radius: 10px; /* 둥글게 */
+}
+
+main {
+  background-color:#ade4af;
+  height: 800px;
+}
+
+/* 인풋박스 및 셀렉트 박스 스타일 조절 */
+#name_input {
+  padding-left: 5px;
+  width: 70px;
+  height: 20px;
+  font-size: 16px;
+}
+
+#number_input {
+  padding-left: 5px;
+  width: 150px;
+  height: 20px;
+  font-size: 16px;
+}
+
+#email_input {
+  padding-left: 5px;
+  height: 20px;
+  width: 200px;
+  font-size: 16px;
+}
+#school_id_number_input{
+  padding-left: 5px;
+  height: 20px;
+  width: 60px;
+  font-size: 16px;
+}
+select {
+  font-size: 16px;
+}
+

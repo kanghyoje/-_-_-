@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/all.css">
+  <link rel="stylesheet" href="../css/form.css">
+  <link rel="icon" href="../image/logo.png" >
+  <title>신청서</title>
+</head>
+<body>
+  <header>
+    <div id="title-box"> <!-- 제목 -->
+      <a href="../html/main.html" id="title" target="_blank"><img src="../image/logo.png" alt="logo" id="logo-icon"><h1>Clean Plate</h1></a>
+    </div>
+    <nav> <!-- 메뉴 -->
+      <ul id="nav">
+        <li>잔반 줄이기
+          <ul>
+            <a href="../html/solution.html" target="_blank"><li>해결방안</li></a>
+            <li>홍보 동영상</li>
+            <li>홍보 포스터</li>
+          </ul>
+        </li>
+        <li>캠페인
+          <ul>
+            <a href="../html/campaign.html" target="_blank"><li>캠페인 조회</li></a>
+            <li>당첨자 발표</li>
+          </ul>
+        </li>
+        <li>식단정보
+          <ul>
+            <li>오늘의 급식</li>
+            <li>식단표</li>
+            <li>영양정보</li>
+          </ul> 
+        </li>
+        <li>고객지원
+          <ul>
+            <li>공지사항</li>
+            <li>자료실</li>
+            <li>문의창</li>
+          </ul>
+        </li>
+        <li>나의 활동
+          <ul>
+            <li>참여 내역</li>
+            <li>나의 잔반 기록</li>
+            <li>회원정보 수정</li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div id="search-login-box">
+      <div id="search-bar"> <!-- 검색 창 -->
+        <form>
+          <label><input type="text" id="search"></label>
+        </form>
+        <img src="../image/search-icon.png" alt="search-icon" id="search-icon">
+      </div>
+      <div id="login"> <!-- 로그인 -->
+        <a href="login.html" id="login-link">로그인</a>
+      </div>
+    </div>
+  </header>
+  <main>
+   <form id="application_form">
+      <fieldset id="application_fieldset">
+        <legend>신청개인정보</legend>
+        <!-- 이름 박스 -->
+        <label><span class="contents">이름</span><input type="text" maxlength="4" id="name_input" autofocus required ></label>
+        <br>
+
+        <!-- 학번박스 -->
+         <label><span class="contents">학번</span><input maxlength="4" id="school_id_number_input" required></label>
+         <br>
+        <!-- 전화번호 박스 -->
+        <label><span class="contents">전화번호</span><input type="tel"  placeholder="예시 010-1234-5678" id="number_input" required></label>
+        <br>
+        
+
+        <!-- 이메일 박스 -->
+        <label><label><span class="contents">학교이메일주소</span></label><input type="email" id="email_input" required></label>
+        <br>
+
+        <!-- 질병 여부 박스 -->
+        <span class="contents">질병여부</span>
+        <label><input type="radio" name="disease" value="yes" required>O</label>
+        <label><input type="radio" name="disease" value="no">X</label>
+        <br>
+
+        <!-- 활동시간 박스 -->
+        <span class="contents">활동시간</span>
+        <select name="which_day" >
+          <option value="1st_day">2026.07.15</option>
+          <option value="2st_day">2026.08.05</option>
+          <option value="3st_day">2026.10.19</option>
+          <option value="4st_day">2026.12.03</option>
+          <option value="5st_day">2026.12.27</option>
+          <option value="6st_day">2027.1.03</option>
+        </select>
+        <br>
+
+        <!-- 신청박스 -->
+        <label><span class="contents">신청 희망 사유</span><textarea maxlength="1000" required></textarea></label>
+        <br>
+        
+        <!-- 개인정보 동의 박스 -->
+        <span class="contents">개인정보수집동의</span>
+        <label><input type="radio" name="agree" value="yes" required>예</label>
+        <label><input type="radio" name="agree" value="no">아니오</label>
+
+        <!-- 버튼 박스 -->
+        <div id="buttons">
+          <button type="submit">제출</button>
+          <button type="reset">재작성</button>
+        </div>
+      </fieldset>
+    </form>
+  </main>
+  <footer>
+    <div class="footer-info"> <!-- 제작 정보 -->
+      <p>제작 : 대구소프트웨어마이스터고등학교</p>
+      <p>제작자 : 1212 송하율, 1207 강효제</p>
+      <p>제작년도 : 2026년 6월 26일</p>
+    </div>
+    <div id="tel" class="footer-info"> <!-- 전화번호 -->
+      <p>교무실 번호 : 053-231-9226</p>
+      <p>행정실 : 053-231-9215</p>
+    </div>
+    <div> <!-- 주의문 -->
+      <p>주의 : 해당 웹사이트는 대구소프트웨어마이스터고등학교의 저작권이므로 복사 또는 불법 유포시 처벌받을 수 있습니다.</p>
+    </div>
+    <ul id="low"> <!-- 법 관련 내용 -->
+      <li>개인정보 처리 방침</li>
+      <li>사이트 이용 약관</li>
+      <li>사용자 쿠키 정책</li>
+    </ul>
+  </footer>
+</body>
+</html>

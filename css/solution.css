@@ -1,0 +1,112 @@
+/* sectioon 크기 지정 */
+.solution-section {
+  width: 100vw;
+  height: 85vh;
+  padding-top: 50px;
+}
+
+#solution1-box {
+  background-color: #E0E5BA;
+}
+
+#solution2-box {
+  background-color: #FEF0C6;
+}
+
+#solution3-box {
+  background-color: #F8F7EB;
+}
+
+/* 부제목 디자인 및 위치 선정 */
+.solution-title {
+  font-size: 30px;
+  font-family: 'SchoolSafetyRoundedSmile';
+  position: absolute;
+  margin-top: 40px;
+  margin-left: 90px;
+}
+
+#solution-info {
+  background-color: #EEF3E3;
+}
+
+/* flex를 사용해 요소들을 정렬 */
+#solution-box-zip {
+  display: flex;
+  justify-content: space-evenly;
+  
+}
+
+/* 공통되는 카드들의 크기와 디자인을 class로 설정 */
+.solution-box {
+  text-decoration: none;
+  font-family: 'SchoolSafetyRoundedSmile';
+  border: 1px solid black;
+  width: 350px;
+  height: 250px;
+  margin-top: 150px;
+  font-size: 30px;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 이미지 크기를 모두 같게 하기 위해 class로 설정 */
+.solution-image {
+  margin-top: 20px;
+  width: 250px;
+  height: 200px;
+  border-radius: 10px;
+}
+
+/* 링크를 방문해도 디자인이 고정되로록 설정 */
+#solution-box-zip > a {
+  text-decoration: none;
+  color: black;
+}
+
+#little-rice {
+  background-color: #E0E5BA;
+}
+
+#eat-hate-food {
+  background-color: #FEF0C6;
+}
+
+#campaign-with-friend {
+  background-color: #F8F7EB;
+}
+
+.solution-info-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 700px;
+  height: 100px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.solution-info-box > p {
+  width: 400px;
+}
+
+.solution-info-box-zip {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  float: right;
+  margin-right: 150px;
+  margin-top: 70px;
+}
+
+.number {
+  font-family: 'SchoolSafetyRoundedSmile';
+  font-size: 25px;
+  margin-right: 100px;
+}
+
+.solution-icon {
+  margin: 40px 0px;
+  border-radius: 10px;
+}

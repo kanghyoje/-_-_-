@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/all.css">
+  <link rel="stylesheet" href="../css/solution.css">
+  <link rel="icon" href="../image/logo.png">
+  <title>해결책</title>
+</head>
+<body>
+  <header>
+    <div id="title-box"> <!-- 이름과 로고 -->
+      <a href="../html/main.html" id="title" target="_blank"><img src="../image/logo.png" alt="logo" id="logo-icon"><h1>Clean Plate</h1></a>
+    </div>
+    <nav>
+      <ul id="nav"> <!-- 목록 -->
+        <li>잔반 줄이기
+          <ul> <!-- 서브 목록 -->
+            <a href="#"><li>해결방안</li></a>
+            <a href="#"><li>홍보 동영상</li></a>
+            <a href="#"><li>홍보 포스터</li></a>
+          </ul>
+        </li>
+        <li>캠페인
+          <ul>
+            <a href="../html/campaign.html" target="_blank"><li>캠페인 조회</li></a>
+            <a href="#"><li>당첨자 발표</li></a>
+          </ul>
+        </li>
+        <li>식단정보
+          <ul>
+            <a href="#"><li>오늘의 급식</li></a>
+            <a href="#"><li>식단표</li></a>
+            <a href="#"><li>영양정보</li></a>
+          </ul> 
+        </li>
+        <li>고객지원
+          <ul>
+            <a href="#"><li>공지사항</li></a>
+            <a href="#"><li>자료실</li></a>
+            <a href="#"><li>문의창</li></a>
+          </ul>
+        </li>
+        <li>나의 활동
+          <ul>
+            <a href="#"><li>참여 내역</li></a>
+            <a href="#"><li>나의 잔반 기록</li></a>
+            <a href="#"><li>회원정보 수정</li></a>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div id="search-bar"> <!-- 검색 창 -->
+      <form>
+        <label><input type="text"></label>
+      </form>
+      <img src="../image/search-icon.png" alt="search-icon" id="search-icon">
+    </div>
+    <div id="login"> <!-- 로그인 -->
+      <a href="login.html" id="login-link">로그인</a>
+    </div>
+  </header>
+  <main>
+    <section class="solution-section" id="solution-info">
+      <div class="solution-title"> <!-- 부제목 -->
+        <p>해결방안 알아보기</p>
+      </div>
+      <div id="solution-box-zip"> <!-- 큰 div를 생성해 요소들을 묶음 -->
+        <a href="#solution1-box"> <!-- 카드, 이때 div를 a로 감싸 링크로 가도록 설계 -->
+          <div class="solution-box" id="little-rice">내가 먹을만큼만 담기
+            <img src="../image/little-rice.png" alt="little-rice-image" class="solution-image">
+          </div> <!-- 카드1 -->
+        </a>
+        <a href="#solution2-box">
+          <div class="solution-box" id="eat-hate-food">싫어하는 반찬도 먹어보기
+            <img src="../image/eat-hate-food.png" alt="eat-hate-food-image" class="solution-image">
+          </div> <!-- 카드2 -->
+        </a>
+        <a href="#solution3-box">
+          <div class="solution-box" id="campaign-with-friend">친구와 같이 캠페인 참여하기
+            <img src="../image/campaign-with-friend.png" alt="campaign-with-friend-image" class="solution-image">
+          </div> <!-- 카드3 -->
+        </a>
+      </div>
+    </section>
+    <section class="solution-section" id="solution1-box"> 
+      <div class="solution-title" id="little-rice-box"> <!-- 솔루션 제목 -->
+        <p>내가 먹을만큼만 담기</p>
+        <img src="../image/little-rice-icon.png" alt="little-rice-icon" class="solution-icon">
+        <p>먹을 만큼만 담는<br>
+          작은 습관이 <br>
+          지구를 지키는 <br>
+          큰 실천이 됩니다.</p>
+      </div>
+      <p></p>
+      <div class="solution-info-box-zip"> <!-- 솔루션 내용 -->
+        <div class="solution-info-box">
+          <div class="number">01</div>
+          <p>음식물 쓰레기를 줄여 환경 오염 예방 가능</p>
+        </div>
+        <div class="solution-info-box">
+          <div class="number">02</div>
+          <p>자신의 식사량을 알 수 있어 건강한 식습관 기르기 가능</p>
+        </div>
+        <div class="solution-info-box">
+          <div class="number">03</div>
+          <p>남은 음식을 처리하는데 드는 비용 절감 가능</p>
+        </div>
+      </div>
+    </section>
+    <section class="solution-section" id="solution2-box">
+      <div class="solution-title"> <!-- 솔루션 제목 -->
+        <p>싫어하는 반찬도 먹어보기</p>
+        <img src="../image/eat-hate-food-icon.png" alt="eat-hate-food-icon.png" class="solution-icon">
+        <p>한 번의 도전이 <br>
+            새로운 맛을 만나게 하고,<br>
+            작은 용기가 <br>
+            건강한 식습관을 만듭니다.</p>
+      </div>
+      <div class="solution-info-box-zip"> <!-- 솔루션 내용 -->
+        <div class="solution-info-box">
+          <div class="number">01</div>
+          <p>다양한 음식을 경험하며 편식 줄이기 가능</p>
+        </div>
+        <div class="solution-info-box">
+          <div class="number">02</div>
+          <p>여러 영양소를 골고루 섭취하여 건강한 성장 가능</p>
+        </div>
+        <div class="solution-info-box">
+          <div class="number">03</div>
+          <p>균형 잡힌 식사로 면역력 향상 가능</p>
+        </div>
+      </div>
+    </section>
+    <section class="solution-section" id="solution3-box">
+      <div class="solution-title"> <!-- 솔루션 제목 -->
+        <p>친구와 같이 캠페인 참여하기</p> 
+        <img src="../image/campaign-with-friend-icon.png" alt="campaign-with-friend-icon" class="solution-icon">
+        <p>
+          혼자보다 함께가, <br>
+          잔반 줄이기는 <br>
+          더 쉬워집니다.
+        </p>
+      </div>
+      <div class="solution-info-box-zip"> <!-- 솔루션 내용 -->
+        <div class="solution-info-box">
+          <div class="number">01</div>
+          <p>여러 명이 음식물 쓰레기를 줄여 환경에 더욱 기여 가능</p>
+        </div>
+        <div class="solution-info-box">
+          <div class="number">02</div>
+          <p>친구들과 함께 잔반을 줄이는 습관 기르기 가능</p>
+        </div>
+        <div class="solution-info-box">
+          <div class="number">03</div>
+          <p>작은 실천이 모여 큰 변화를 만들 수 있다는 점 경험 가능</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-info"> <!-- 제작 정보 -->
+      <p>제작 : 대구소프트웨어마이스터고등학교</p>
+      <p>제작자 : 1212 송하율, 1207 강효제</p>
+      <p>제작년도 : 2026년 6월 26일</p>
+    </div>
+    <div id="tel" class="footer-info"> <!-- 전화번호 -->
+      <p>교무실 번호 : 053-231-9226</p>
+      <p>행정실 : 053-231-9215</p>
+    </div>
+    <div> <!-- 주의문 -->
+      <p>주의 : 해당 웹사이트는 대구소프트웨어마이스터고등학교의 저작권이므로 복사 또는 불법 유포시 처벌받을 수 있습니다.</p>
+    </div>
+    <ul id="low"> <!-- 법 관련 내용 -->
+      <li>개인정보 처리 방침</li>
+      <li>사이트 이용 약관</li>
+      <li>사용자 쿠키 정책</li>
+    </ul>
+  </footer>
+</body>
+</html>
